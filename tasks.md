@@ -50,11 +50,11 @@ Marque `[x]` ao concluir. Siga a ordem. Regras em `AGENTS.md`, funcional em `spe
 
 ## Fase 5 — Qualidade
 
-- [ ] Revisão de acessibilidade (teclado, leitor de tela, contraste)
-- [ ] Lighthouse: PWA, Performance e Accessibility ≥ 90
-- [ ] Teste manual em 375px, 414px e desktop; claro/escuro
-- [ ] Conferir fidelidade visual com `design/`
-- [ ] README curto (como rodar, regra de recomendação, privacidade)
+- [x] Revisão de acessibilidade (teclado, leitor de tela, contraste)
+- [x] Lighthouse: PWA, Performance e Accessibility ≥ 90
+- [x] Teste manual em 375px, 414px e desktop; claro/escuro
+- [x] Conferir fidelidade visual com `design/`
+- [x] README curto (como rodar, regra de recomendação, privacidade)
 
 ## Fase 6 — Deploy
 
