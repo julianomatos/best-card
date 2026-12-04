@@ -29,15 +29,15 @@ Marque `[x]` ao concluir. Siga a ordem. Regras em `AGENTS.md`, funcional em `spe
 
 ## Fase 3 — UI
 
-- [ ] Layout base e rotas (React Router): `/`, `/cartoes`, `/cartoes/:id`, `/configuracoes` (container mobile, safe-area, navegação conforme design)
-- [ ] Componentes ui: Button, Input, CurrencyInput, DayPicker (1–31), Sheet, ProgressBar, Badge, ConfirmDialog
-- [ ] `CardForm` (cadastro/edição) com validação e mensagens pt-BR
-- [ ] `BestCardHero` + campo "Valor da compra" + `aria-live`
-- [ ] `CardList` / `CardItem` com barra de uso e edição rápida do usado
-- [ ] Tela de detalhe com linha do tempo do ciclo (rota inexistente → redirecionar para `/cartoes`)
-- [ ] Estado vazio
-- [ ] Configurações: tema (claro/escuro/sistema), backup, apagar dados, aviso de privacidade
-- [ ] Atualizar "hoje" em `visibilitychange` e virada de dia
+- [x] Layout base e rotas (React Router): `/`, `/cartoes`, `/cartoes/:id`, `/configuracoes` (container mobile, safe-area, navegação conforme design)
+- [x] Componentes ui: Button, Input, CurrencyInput, DayPicker (1–31), Sheet, ProgressBar, Badge, ConfirmDialog
+- [x] `CardForm` (cadastro/edição) com validação e mensagens pt-BR
+- [x] `BestCardHero` + campo "Valor da compra" + `aria-live`
+- [x] `CardList` / `CardItem` com barra de uso e edição rápida do usado
+- [x] Tela de detalhe com linha do tempo do ciclo (rota inexistente → redirecionar para `/cartoes`)
+- [x] Estado vazio
+- [x] Configurações: tema (claro/escuro/sistema), backup, apagar dados, aviso de privacidade
+- [x] Atualizar "hoje" em `visibilitychange` e virada de dia
 
 ## Fase 4 — PWA
 

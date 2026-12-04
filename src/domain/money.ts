@@ -31,8 +31,8 @@ export function parseBRLToCents(value: string): number | null {
 }
 
 export function formatBRL(cents: number): string {
-  if (!Number.isSafeInteger(cents) || cents < 0) {
-    throw new RangeError('O valor em centavos deve ser um inteiro não negativo.');
+  if (!Number.isSafeInteger(cents)) {
+    throw new RangeError('O valor em centavos deve ser um número inteiro seguro.');
   }
 
   return brlFormatter.format(cents / 100);

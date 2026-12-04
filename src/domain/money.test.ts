@@ -26,8 +26,8 @@ describe('formatBRL', () => {
     expect(formatBRL(123456)).toBe('R$\u00a01.234,56');
   });
 
-  it('rejeita valores negativos ou não inteiros', () => {
-    expect(() => formatBRL(-1)).toThrow(RangeError);
+  it('formata saldos negativos e rejeita valores não inteiros', () => {
+    expect(formatBRL(-100)).toBe('-R$\u00a01,00');
     expect(() => formatBRL(1.5)).toThrow(RangeError);
   });
 });
