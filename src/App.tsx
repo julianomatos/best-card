@@ -6,6 +6,8 @@ import { CardsPage } from '@/routes/CardsPage';
 import { CardDetailPage } from '@/routes/CardDetailPage';
 import { HomePage } from '@/routes/HomePage';
 import { SettingsPage } from '@/routes/SettingsPage';
+import { PwaInstallPrompt } from '@/components/features/PwaInstallPrompt';
+import { PwaUpdatePrompt } from '@/components/features/PwaUpdatePrompt';
 
 export type AppOutletContext = {
   today: Date;
@@ -29,6 +31,8 @@ function AppLayout() {
       </header>
 
       <main className="app-content">
+        <PwaInstallPrompt />
+        <PwaUpdatePrompt />
         <Outlet context={{ today } satisfies AppOutletContext} />
       </main>
 

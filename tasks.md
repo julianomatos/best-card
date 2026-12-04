@@ -41,12 +41,12 @@ Marque `[x]` ao concluir. Siga a ordem. Regras em `AGENTS.md`, funcional em `spe
 
 ## Fase 4 — PWA
 
-- [ ] Configurar `VitePWA` em `vite.config.ts`: manifest (name, short_name, `display: standalone`, `lang: pt-BR`, theme/background color, ícones 192/512/maskable), `registerType: 'autoUpdate'`, precache do app shell, `navigateFallback: '/index.html'`
-- [ ] Ícones em `public/` + apple-touch-icon
-- [ ] Meta tags no `index.html` (`theme-color`, `viewport-fit=cover`, `apple-mobile-web-app-*`)
-- [ ] Prompt de instalação (`beforeinstallprompt`) no Android/desktop e dica para iOS
-- [ ] Aviso discreto de "nova versão disponível" (hook `useRegisterSW`)
-- [ ] Validar offline em build de produção (`pnpm build && pnpm preview`)
+- [x] Configurar `VitePWA` em `vite.config.ts`: manifest (name, short_name, `display: standalone`, `lang: pt-BR`, theme/background color, ícones 192/512/maskable), `registerType: 'autoUpdate'`, precache do app shell, `navigateFallback: '/index.html'`
+- [x] Ícones em `public/` + apple-touch-icon
+- [x] Meta tags no `index.html` (`theme-color`, `viewport-fit=cover`, `apple-mobile-web-app-*`)
+- [x] Prompt de instalação (`beforeinstallprompt`) no Android/desktop e dica para iOS
+- [x] Aviso discreto de "nova versão disponível" (hook `useRegisterSW`)
+- [x] Validar offline em build de produção (`pnpm build && pnpm preview`)
 
 ## Fase 5 — Qualidade
 
