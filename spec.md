@@ -46,7 +46,7 @@ Para cada cartão, com `today`:
 
 ## 5. Telas
 1. **Início**: hero "Melhor cartão hoje" (nome, cor, dias até pagar, data de vencimento, limite disponível), campo opcional "Valor da compra", lista de alternativas, botão adicionar cartão.
-2. **Lista de cartões**: card com barra de uso (verde <70%, âmbar 70–90%, vermelho >90%), fecha/vence, ação rápida de atualizar usado.
+2. **Lista de cartões**: resumo com total utilizado e limite somando todos os cartões, com percentual de utilização; cards individuais com barra de uso (verde <70%, âmbar 70–90%, vermelho >90%), fecha/vence e ação rápida de atualizar usado.
 3. **Cadastro/edição** (bottom sheet no mobile).
 4. **Detalhe do cartão**: linha do tempo do ciclo (hoje → fechamento → vencimento) e próximas 3 datas.
 5. **Configurações**: tema (claro/escuro/sistema), exportar/importar backup JSON, apagar todos os dados, aviso de privacidade.

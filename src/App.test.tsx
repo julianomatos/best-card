@@ -42,6 +42,34 @@ describe('app routes and card setup', () => {
     expect(screen.getByText('Melhor cartão hoje')).toBeTruthy();
   });
 
+  it('shows aggregated used and total limits on the card list', () => {
+    useCardsStore.getState().addCard({
+      name: 'Cartão A',
+      closingDay: 10,
+      dueDay: 20,
+      limitCents: 500000,
+      usedCents: 150000,
+    });
+    useCardsStore.getState().addCard({
+      name: 'Cartão B',
+      closingDay: 15,
+      dueDay: 25,
+      limitCents: 1000000,
+      usedCents: 173456,
+    });
+
+    render(
+      <MemoryRouter initialEntries={['/cartoes']}>
+        <App />
+      </MemoryRouter>,
+    );
+
+    expect(screen.getByRole('heading', { name: 'Resumo da carteira' })).toBeTruthy();
+    expect(screen.getByText(/3\.234,56/)).toBeTruthy();
+    expect(screen.getByText(/15\.000,00/)).toBeTruthy();
+    expect(screen.getByText('22%')).toBeTruthy();
+  });
+
   it('redirects an unknown card detail to the card list', async () => {
     render(
       <MemoryRouter initialEntries={['/cartoes/nao-existe']}>

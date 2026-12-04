@@ -33,7 +33,7 @@ Marque `[x]` ao concluir. Siga a ordem. Regras em `AGENTS.md`, funcional em `spe
 - [x] Componentes ui: Button, Input, CurrencyInput, DayPicker (1–31), Sheet, ProgressBar, Badge, ConfirmDialog
 - [x] `CardForm` (cadastro/edição) com validação e mensagens pt-BR
 - [x] `BestCardHero` + campo "Valor da compra" + `aria-live`
-- [x] `CardList` / `CardItem` com barra de uso e edição rápida do usado
+- [x] `CardList` / `CardItem` com barra de uso e edição rápida do usado; resumo agregado de limite e uso
 - [x] Tela de detalhe com linha do tempo do ciclo (rota inexistente → redirecionar para `/cartoes`)
 - [x] Estado vazio
 - [x] Configurações: tema (claro/escuro/sistema), backup, apagar dados, aviso de privacidade
@@ -58,5 +58,5 @@ Marque `[x]` ao concluir. Siga a ordem. Regras em `AGENTS.md`, funcional em `spe
 
 ## Fase 6 — Deploy
 
-- [ ] Deploy estático (Vercel, Netlify ou Cloudflare Pages) com HTTPS e rewrite SPA para `index.html`
-- [ ] Testar instalação no Android e iOS
+- [x] Deploy estático Cloudflare Pages com HTTPS e rewrite SPA para `index.html`
+- [x] Testar instalação no Android e iOS

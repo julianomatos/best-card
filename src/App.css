@@ -215,6 +215,39 @@ select:focus-visible {
   gap: 12px;
 }
 
+.cards-summary__amounts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.cards-summary__amounts dt {
+  color: var(--on-surface-variant);
+  font-size: 13px;
+}
+
+.cards-summary__amounts dd {
+  margin: 4px 0 0;
+  font-size: 17px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.cards-summary__usage {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--on-surface-variant);
+  font-size: 13px;
+}
+
+.cards-summary__usage strong {
+  color: var(--on-surface);
+  font-variant-numeric: tabular-nums;
+}
+
 .hero-card {
   display: flex;
   flex-direction: column;

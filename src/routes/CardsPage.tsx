@@ -5,6 +5,9 @@ import { CardList } from '@/components/features/CardList';
 import { EmptyState } from '@/components/features/EmptyState';
 import { ConfirmDialog } from '@/components/ui/ConfirmDialog';
 import { Button } from '@/components/ui/Button';
+import { ProgressBar } from '@/components/ui/ProgressBar';
+import { formatBRL } from '@/domain/money';
+import { getUsagePercent } from '@/lib/card-usage';
 import { useCardsStore } from '@/store/cards-store';
 
 export function CardsPage() {
@@ -16,6 +19,9 @@ export function CardsPage() {
   const [formOpen, setFormOpen] = useState(false);
   const [editingCard, setEditingCard] = useState<CreditCard>();
   const [cardToRemove, setCardToRemove] = useState<CreditCard>();
+  const totalLimitCents = cards.reduce((total, card) => total + card.limitCents, 0);
+  const totalUsedCents = cards.reduce((total, card) => total + card.usedCents, 0);
+  const usagePercent = Math.round(getUsagePercent(totalUsedCents, totalLimitCents));
 
   const openNewCard = () => {
     setEditingCard(undefined);
@@ -66,12 +72,36 @@ export function CardsPage() {
       {cards.length === 0 ? (
         <EmptyState onAddCard={openNewCard} />
       ) : (
-        <CardList
-          cards={cards}
-          onEdit={openEditCard}
-          onRemove={setCardToRemove}
-          onUpdateUsed={updateUsed}
-        />
+        <>
+          <section className="surface-card cards-summary" aria-labelledby="cards-summary-title">
+            <h2 id="cards-summary-title">Resumo da carteira</h2>
+            <dl className="cards-summary__amounts">
+              <div>
+                <dt>Total utilizado</dt>
+                <dd>{formatBRL(totalUsedCents)}</dd>
+              </div>
+              <div>
+                <dt>Limite total</dt>
+                <dd>{formatBRL(totalLimitCents)}</dd>
+              </div>
+            </dl>
+            <div className="cards-summary__usage">
+              <span>Utilização total</span>
+              <strong>{usagePercent}%</strong>
+            </div>
+            <ProgressBar
+              usedCents={totalUsedCents}
+              limitCents={totalLimitCents}
+              label="Utilização total do limite de crédito"
+            />
+          </section>
+          <CardList
+            cards={cards}
+            onEdit={openEditCard}
+            onRemove={setCardToRemove}
+            onUpdateUsed={updateUsed}
+          />
+        </>
       )}
 
       <CardFormSheet
