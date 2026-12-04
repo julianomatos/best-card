@@ -1,0 +1,364 @@
+<!DOCTYPE html><html lang="pt-BR" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Best Card — Melhor cartão hoje (Escuro)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'good': '#10B981',
+        'warning': '#F59E0B',
+        'danger': '#EF4444',
+        'card-purple': '#820AD1',
+        'card-purple-deep': '#5B0696',
+        'card-orange': '#EC7000',
+        'card-orange-deep': '#C25100',
+        'card-amber': '#FF7A00',
+        'card-amber-deep': '#D45800',
+        'card-charcoal': '#1F2937',
+        'card-charcoal-deep': '#0F172A',
+        'card-red': '#CC0000',
+        'card-red-deep': '#990000',
+        'card-indigo': '#4F46E5',
+        'card-indigo-deep': '#3730A3',
+        'card-emerald': '#059669',
+        'card-emerald-deep': '#047857',
+        'card-sky': '#0284C7',
+        'card-sky-deep': '#0369A1',
+        'light-primary': '#4F46E5',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E2DFFF',
+        'light-on-primary-container': '#1D00A5',
+        'light-secondary': '#006C49',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D1FAE5',
+        'light-on-secondary-container': '#065F46',
+        'light-tertiary': '#92400E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF3C7',
+        'light-on-tertiary-container': '#78350F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'light-background': '#F8F8FC',
+        'light-on-background': '#1B1B24',
+        'light-surface': '#F8F8FC',
+        'light-surface-dim': '#DCD8E5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FA',
+        'light-surface-container': '#ECEAF6',
+        'light-surface-container-high': '#E4E1EE',
+        'light-surface-container-highest': '#DDD9E8',
+        'light-on-surface': '#1B1B24',
+        'light-surface-variant': '#E3E0F4',
+        'light-on-surface-variant': '#464555',
+        'light-outline': '#777587',
+        'light-outline-variant': '#C7C4D8',
+        'light-inverse-surface': '#302F39',
+        'light-inverse-on-surface': '#F3EFFC',
+        'light-inverse-primary': '#C3C0FF',
+        'dark-primary': '#818CF8',
+        'dark-on-primary': '#130D47',
+        'dark-primary-container': '#3730A3',
+        'dark-on-primary-container': '#E0E7FF',
+        'dark-secondary': '#34D399',
+        'dark-on-secondary': '#003824',
+        'dark-secondary-container': '#064E3B',
+        'dark-on-secondary-container': '#A7F3D0',
+        'dark-tertiary': '#FBBF24',
+        'dark-on-tertiary': '#451A03',
+        'dark-tertiary-container': '#78350F',
+        'dark-on-tertiary-container': '#FEF3C7',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#450A0A',
+        'dark-error-container': '#7F1D1D',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0F1017',
+        'dark-on-background': '#E4E1EE',
+        'dark-surface': '#0F1017',
+        'dark-surface-dim': '#0B0C12',
+        'dark-surface-bright': '#262734',
+        'dark-surface-container-lowest': '#0A0B10',
+        'dark-surface-container-low': '#171822',
+        'dark-surface-container': '#1E1F2B',
+        'dark-surface-container-high': '#272836',
+        'dark-surface-container-highest': '#323344',
+        'dark-on-surface': '#E4E1EE',
+        'dark-surface-variant': '#323344',
+        'dark-on-surface-variant': '#B8B6C8',
+        'dark-outline': '#8E8C9F',
+        'dark-outline-variant': '#38394B',
+        'dark-inverse-surface': '#E4E1EE',
+        'dark-inverse-on-surface': '#1B1B24',
+        'dark-inverse-primary': '#4F46E5',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'card': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['17px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="relative min-h-[884px] w-full max-w-[430px] mx-auto bg-dark-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Header -->
+    <header class="px-page-margin pt-[max(20px,env(safe-area-inset-top))] pb-4 flex items-center justify-between gap-3">
+      <div>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Best Card</h1>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant capitalize">sexta, 4 de dezembro</p>
+      </div>
+      <a href="../settings/Settings.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Configurações" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant/60 hover:bg-dark-surface-container-high active:scale-95 transition-transform duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[20px]">settings</span>
+      </a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pb-36 flex flex-col gap-6">
+      <!-- Page Title -->
+      <section aria-labelledby="hero-section-title" class="flex flex-col gap-3">
+        <h2 id="hero-section-title" data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface-variant">Melhor cartão hoje</h2>
+
+        <!-- Hero Card -->
+        <a href="../card-detail/CardDetail.html" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="block rounded-card bg-gradient-to-br from-card-purple to-card-purple-deep p-6 text-light-on-primary shadow-lg hover:opacity-95 transition-opacity duration-state-change">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-on-primary/20 font-label text-label-sm text-light-on-primary uppercase tracking-wider">USE HOJE</span>
+            <span class="material-symbols-outlined text-[22px] text-light-on-primary/80" aria-hidden="true">credit_card</span>
+          </div>
+
+          <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary mb-1">Nubank</p>
+
+          <div class="flex items-baseline gap-2 mb-1">
+            <span data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-primary tabular-nums">36 dias</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary/90 mb-5">para pagar • vence em 15 jan</p>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <span data-design-text-token="label-md" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-on-primary/15 font-label text-label-md text-light-on-primary">
+              <span class="material-symbols-outlined text-[15px]" aria-hidden="true">event</span>
+              Fecha em 1 dia
+            </span>
+            <span data-design-text-token="label-md" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-on-primary/15 font-label text-label-md text-light-on-primary tabular-nums">
+              <span class="material-symbols-outlined text-[15px]" aria-hidden="true">account_balance_wallet</span>
+              Disponível R$ 3.200,00
+            </span>
+          </div>
+        </a>
+      </section>
+
+      <!-- Optional Purchase Amount Input -->
+      <section aria-label="Simular valor da compra">
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5 w-full">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Valor da compra (opcional)</span>
+          <div class="relative flex items-center">
+            <span aria-hidden="true" class="absolute left-4 font-label text-label-lg text-dark-on-surface-variant">R$</span>
+            <input id="purchase-amount-dark" type="text" inputmode="decimal" placeholder="0,00" aria-describedby="purchase-amount-dark-hint" class="w-full min-h-[44px] pl-11 pr-4 py-2.5 rounded-md bg-dark-surface-container border border-dark-outline-variant text-body-lg text-dark-on-surface tabular-nums placeholder:text-dark-outline focus:border-dark-primary focus:ring-2 focus:ring-dark-primary/25">
+          </div>
+          <span id="purchase-amount-dark-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Mostramos só cartões com limite suficiente</span>
+        </label>
+      </section>
+
+      <!-- Other Options Ranked -->
+      <section aria-labelledby="other-options-dark-title" class="flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 id="other-options-dark-title" data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Outras opções</h2>
+          <span id="options-count-dark" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">4 cartões</span>
+        </div>
+
+        <div id="ranked-cards-list-dark" class="flex flex-col gap-2.5">
+          <!-- Itaú -->
+          <a href="../card-detail/CardDetail.html" data-card-available="1300" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-card bg-dark-surface-container p-4 border border-dark-outline-variant/40 flex flex-col gap-2.5 hover:bg-dark-surface-container-high transition-colors duration-state-change min-h-[44px]">
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <span class="w-3 h-3 rounded-full bg-card-orange shrink-0"></span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Itaú</span>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary tabular-nums">Paga em 29 dias</span>
+            </div>
+            <div class="flex items-center justify-between gap-3">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Fecha em 18 dias</span>
+              <div class="w-24 h-1.5 rounded-full bg-dark-surface-container-highest overflow-hidden" aria-label="76% do limite usado">
+                <div class="h-full w-[76%] rounded-full bg-warning"></div>
+              </div>
+            </div>
+          </a>
+
+          <!-- Inter -->
+          <a href="../card-detail/CardDetail.html" data-card-available="3050" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-card bg-dark-surface-container p-4 border border-dark-outline-variant/40 flex flex-col gap-2.5 hover:bg-dark-surface-container-high transition-colors duration-state-change min-h-[44px]">
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <span class="w-3 h-3 rounded-full bg-card-amber shrink-0"></span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Inter</span>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary tabular-nums">Paga em 24 dias</span>
+            </div>
+            <div class="flex items-center justify-between gap-3">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Fecha em 14 dias</span>
+              <div class="w-24 h-1.5 rounded-full bg-dark-surface-container-highest overflow-hidden" aria-label="24% do limite usado">
+                <div class="h-full w-[24%] rounded-full bg-good"></div>
+              </div>
+            </div>
+          </a>
+
+          <!-- C6 -->
+          <a href="../card-detail/CardDetail.html" data-card-available="150" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-card bg-dark-surface-container p-4 border border-dark-outline-variant/40 flex flex-col gap-2.5 hover:bg-dark-surface-container-high transition-colors duration-state-change min-h-[44px]">
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <span class="w-3 h-3 rounded-full bg-dark-outline shrink-0 border border-dark-outline-variant"></span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">C6</span>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary tabular-nums">Paga em 18 dias</span>
+            </div>
+            <div class="flex items-center justify-between gap-3">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Fecha em 8 dias</span>
+              <div class="w-24 h-1.5 rounded-full bg-dark-surface-container-highest overflow-hidden" aria-label="96% do limite usado">
+                <div class="h-full w-[96%] rounded-full bg-danger"></div>
+              </div>
+            </div>
+          </a>
+
+          <!-- Santander -->
+          <a href="../card-detail/CardDetail.html" data-card-available="1800" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-card bg-dark-surface-container p-4 border border-dark-outline-variant/40 flex flex-col gap-2.5 hover:bg-dark-surface-container-high transition-colors duration-state-change min-h-[44px]">
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <span class="w-3 h-3 rounded-full bg-card-red shrink-0"></span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Santander</span>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary tabular-nums">Paga em 14 dias</span>
+            </div>
+            <div class="flex items-center justify-between gap-3">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Fecha em 4 dias</span>
+              <div class="w-24 h-1.5 rounded-full bg-dark-surface-container-highest overflow-hidden" aria-label="40% do limite usado">
+                <div class="h-full w-[40%] rounded-full bg-good"></div>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floating Action Button -->
+    <div class="fixed bottom-20 left-1/2 -translate-x-1/2 w-full max-w-[430px] px-page-margin flex justify-end pointer-events-none z-20">
+      <a href="../add-edit-card/AddEditCard.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="pointer-events-auto inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-3 rounded-full bg-light-primary text-light-on-primary shadow-lg hover:opacity-95 active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Adicionar cartão</span>
+      </a>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="Navegação principal" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] bg-dark-surface-container-low border-t border-dark-outline-variant/50 px-6 pt-2 pb-[max(12px,env(safe-area-inset-bottom))] flex items-center justify-around z-30">
+      <a href="../home-dark/HomeDark.html" aria-current="page" class="flex flex-col items-center justify-center gap-1 min-h-[44px] min-w-[72px] text-dark-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">today</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Hoje</span>
+      </a>
+      <a href="../my-cards/MyCards.html" class="flex flex-col items-center justify-center gap-1 min-h-[44px] min-w-[72px] text-dark-on-surface-variant hover:text-dark-on-surface">
+        <span class="material-symbols-outlined text-[22px]">credit_card</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Meus cartões</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      const input = document.getElementById('purchase-amount-dark');
+      const list = document.getElementById('ranked-cards-list-dark');
+      const countEl = document.getElementById('options-count-dark');
+      if (!input || !list) return;
+
+      input.addEventListener('input', function (e) {
+        const digits = e.target.value.replace(/\D/g, '');
+        if (!digits) {
+          e.target.value = '';
+          filterCards(0);
+          return;
+        }
+        const value = parseInt(digits, 10) / 100;
+        e.target.value = value.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        filterCards(value);
+      });
+
+      function filterCards(amount) {
+        const items = list.querySelectorAll('a[data-card-available]');
+        let visible = 0;
+        items.forEach(function (item) {
+          const avail = parseFloat(item.getAttribute('data-card-available') || '0');
+          if (amount <= avail) {
+            item.classList.remove('hidden');
+            visible++;
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+        if (countEl) {
+          countEl.textContent = visible === 1 ? '1 cartão' : visible + ' cartões';
+        }
+      }
+    })();
+  </script>
+
+
+</body></html>
