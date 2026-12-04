@@ -12,13 +12,12 @@ Marque `[x]` ao concluir. Siga a ordem. Regras em `AGENTS.md`, funcional em `spe
 - [x] Criar `design/ds.md` resumindo o design system
 
 ## Fase 1 — Domínio (puro + testes)
-
-- [ ] `types.ts` e schemas Zod (`CreditCard`, `CardInput`)
-- [ ] `money.ts`: parse/format BRL, centavos
-- [ ] `dates.ts`: `clampDay`, `nextClosingDate`, `nextDueDate`, `daysBetween`
-- [ ] `recommend.ts`: `computeCycle(card, today)` e `rankCards(cards, today, purchaseCents?)`
-- [ ] Testes: virada de mês/ano, dia 29/30/31 em fevereiro, vencimento < fechamento, hoje = dia do fechamento, empate, sem limite, lista vazia
-- [ ] Teste do exemplo da spec (A=36 dias, B=29 dias)
+- [x] `types.ts` e schemas Zod (`CreditCard`, `CardInput`)
+- [x] `money.ts`: parse/format BRL, centavos
+- [x] `dates.ts`: `clampDay`, `nextClosingDate`, `nextDueDate`, `daysBetween`
+- [x] `recommend.ts`: `computeCycle(card, today)` e `rankCards(cards, today, purchaseCents?)`
+- [x] Testes: virada de mês/ano, dia 29/30/31 em fevereiro, vencimento < fechamento, hoje = dia do fechamento, empate, sem limite, lista vazia
+- [x] Teste do exemplo da spec (A=36 dias, B=29 dias)
 
 ## Fase 2 — Persistência
 
