@@ -8,7 +8,7 @@ Marque `[x]` ao concluir. Siga a ordem. Regras em `AGENTS.md`, funcional em `spe
 - [ ] Instalar Tailwind v4 com `@tailwindcss/vite`
 - [ ] Instalar: react-router, zustand, zod, react-hook-form, @hookform/resolvers, date-fns, vite-plugin-pwa, vitest, jsdom, @testing-library/react
 - [ ] Copiar export do Stitch para `design/` e extrair tokens (cores, raios, sombras, tipografia) para `@theme`/CSS vars
-- [ ] Criar `design/ds.md` resumindo o design system (se o Stitch não gerou)
+- [ ] Criar `design/ds.md` resumindo o design system
 
 ## Fase 1 — Domínio (puro + testes)
 - [ ] `types.ts` e schemas Zod (`CreditCard`, `CardInput`)
