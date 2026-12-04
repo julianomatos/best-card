@@ -12,6 +12,7 @@ Marque `[x]` ao concluir. Siga a ordem. Regras em `AGENTS.md`, funcional em `spe
 - [x] Criar `design/ds.md` resumindo o design system
 
 ## Fase 1 — Domínio (puro + testes)
+
 - [x] `types.ts` e schemas Zod (`CreditCard`, `CardInput`)
 - [x] `money.ts`: parse/format BRL, centavos
 - [x] `dates.ts`: `clampDay`, `nextClosingDate`, `nextDueDate`, `daysBetween`
@@ -21,10 +22,10 @@ Marque `[x]` ao concluir. Siga a ordem. Regras em `AGENTS.md`, funcional em `spe
 
 ## Fase 2 — Persistência
 
-- [ ] `cards-store.ts` (Zustand + persist, `version: 1`, `migrate`)
-- [ ] Ações: add, update, remove, updateUsed, replaceAll
-- [ ] Tratamento de localStorage indisponível/corrompido (storage seguro com try/catch)
-- [ ] Backup: exportar JSON e importar com validação Zod (confirmar antes de sobrescrever)
+- [x] `cards-store.ts` (Zustand + persist, `version: 1`, `migrate`)
+- [x] Ações: add, update, remove, updateUsed, replaceAll
+- [x] Tratamento de localStorage indisponível/corrompido (storage seguro com try/catch)
+- [x] Backup: exportar JSON e importar com validação Zod (confirmar antes de sobrescrever)
 
 ## Fase 3 — UI
 
